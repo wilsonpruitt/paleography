@@ -48,6 +48,14 @@ Two consequences:
   That matrix (a) orders the curriculum (teach the hard pairs) and (b) is the
   hard-example mining an HTR project pays annotators for. This is the concrete form of
   "the two tasks inform each other" — not a vague synergy, a shared table.
+- ⭐ **The matrix starts empty, and learners meet the hard pairs before it has any mass.**
+  So attested confusions get written down as they are met, in
+  **`research/letterform-confusions.md`** — a pair earns a line only when it has actually
+  misled a reader on a named page. That file seeds the drills the matrix cannot yet order,
+  and tells HTR error analysis where to look first. First entry: **gothic *x* ↔ r-rotunda**,
+  which turned *maxime* into the non-word "marie" for two independent readers of a 1495
+  incunable and nearly put a false `[sic]` on the print. Confusions met in early printed
+  type belong there too — those founts were cut to imitate the hands this project teaches.
 
 ## 2. The asset: ground truth in the right shape
 
